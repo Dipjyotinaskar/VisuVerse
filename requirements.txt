@@ -1,0 +1,12 @@
+opencv-python
+numpy
+tensorflow
+pillow
+pyttsx3
+scikit-learn
+matplotlib
+mediapipe
+setuptools
+torch
+torchaudio
+torchvision

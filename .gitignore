@@ -1,0 +1,30 @@
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python Cache and Compiled Files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Environment Variables and Secrets (Never commit passwords!)
+.env
+*.env
+
+# IDE and Code Editor Settings
+.vscode/
+.idea/
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+
+# Datasets and Large Files
+dataset/
+asl_alphabet_train/
+asl_alphabet_test/
